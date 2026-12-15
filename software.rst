@@ -21,6 +21,18 @@ https://pyam-iamc.readthedocs.io
 
 .. _nomenclature:
 
+Evaluation: **scenariocompass**
+-------------------------------
+
+.. figure:: _static/SCI-logo-title.svg
+   :target: https://scenariocompass.readthedocs.io
+   :align: right
+   :width: 300px
+
+Scripts for scenario evaluation and diagnostics of emissions & climate pathways
+
+https://scenariocompass.readthedocs.io
+
 Scenario processing: **nomenclature**
 -------------------------------------
 
